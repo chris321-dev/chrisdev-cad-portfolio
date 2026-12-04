@@ -1,18 +1,14 @@
-// const Home = () => {
-//   return (
-//     <section>
-//       <h1>ChrisDev CAD Portfolio</h1>
 
-//       <p>
-//         Civil Engineering Technology — Civil & Structural CAD Drafting
-//       </p>
+import Hero from "../components/Hero";
+import Projects from "../components/Projects";
 
-//       <p>
-//         A collection of selected civil and structural drafting work,
-//         projects, and skills developed throughout my studies.
-//       </p>
-//     </section>
-//   );
-// };
+const Home = () => {
+  return (
+    <>
+      <Hero />
+      <Projects />
+    </>
+  );
+};
 
-// export default Home;
+export default Home;

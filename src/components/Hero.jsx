@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import styles from "./Hero.module.css";
 
 const Hero = () => {
@@ -19,9 +20,12 @@ const Hero = () => {
           View My Work
         </a>
 
-        <a href="#about" className={styles.secondaryButton}>
+        {/* <a href="#about" className={styles.secondaryButton}>
           About Me
-        </a>
+        </a> */}
+        <Link to="/about" className={styles.secondaryButton}>
+          About Me
+        </Link>
       </div>
     </section>
   );

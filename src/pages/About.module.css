@@ -1,0 +1,37 @@
+
+.about {
+  width: 100%;
+  padding: 5rem 1.5rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.about h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.about p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+  color: #444;
+}
+
+@media (max-width: 600px) {
+  .about {
+    padding: 3rem 1rem;
+  }
+
+  .about h1 {
+    font-size: 2rem;
+  }
+}

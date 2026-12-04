@@ -1,14 +1,18 @@
+import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Projects from "./components/Projects";
+import Home from "./pages/Home";
+import About from "./pages/About";
 import styles from "./App.module.css";
 
 const App = () => {
   return (
     <main className={styles.app}>
       <Navbar />
-      <Hero />
-      <Projects /> 
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
     </main>
   );
 };
